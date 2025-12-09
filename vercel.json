@@ -1,0 +1,15 @@
+{
+  "builds": [
+    {
+      "src": "public/build/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "public/build/index.html"
+    }
+  ],
+  "outputDirectory": "public/build"
+}
